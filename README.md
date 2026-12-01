@@ -18,4 +18,4 @@ you can visit it here: https://aeronwtf11.github.io/wtforax.com/
 
 feel free to look through the code. it's probably not the cleanest thing ever but it works lol.
 
-that's about it :3
+that's about it
