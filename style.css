@@ -43,10 +43,9 @@ p {
 section {
     padding: 20px;
     margin-bottom: 30px;
-    border: 2px solid #8EE0B7;
-    border-color: #73616D;
+    border: 2px solid #505050;
     border-radius: 2px;
-    background-color: rgba(12, 13, 17, 0.76);
+    background-color: rgba(20, 20, 20, 0.94);
 }
 
 main {
@@ -69,7 +68,7 @@ ul {
 .highlights-list li + li {
     margin-top: 18px;
     padding-top: 18px;
-    border-top: 1px solid #73616D;
+    border-top: 1px solid #505050;
 }
 
 .highlights-list time {
